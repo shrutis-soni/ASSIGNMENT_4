@@ -1,0 +1,4 @@
+Mouse | 450.0
+Keyboard | 720.0
+Monitor | 6300.0
+Pendrive | 360.0
